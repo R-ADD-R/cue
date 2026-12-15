@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>梯度下降专项练习 · CUE</title>
+  <link rel="stylesheet" href="./demo.css">
+  <script type="module" src="./demo.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div><p class="brand">CUE · 专项练习</p><h1>学习率与梯度下降</h1></div>
+      <span id="status" class="chip" role="status">正在读取进度</span>
+    </header>
+    <div class="columns">
+      <section aria-labelledby="plot-title">
+        <h2 id="plot-title">观察迭代轨迹</h2>
+        <p>从 x₀ = 2 出发，最小化 f(x) = x²。比较迭代点接近、越过和远离最低点的情形。</p>
+        <label for="rate">学习率 <output id="rate-value" for="rate">0.10</output></label>
+        <input type="range" id="rate" min="0" max="1.20" step="0.05" value="0.10">
+        <svg id="chart" viewBox="0 0 520 220" role="img" aria-label="迭代次数与位置的折线图"></svg>
+        <p id="behavior"></p>
+        <p class="source" id="source"></p>
+      </section>
+      <section aria-labelledby="practice-title">
+        <h2 id="practice-title">独立练习</h2>
+        <p id="question">正在加载题目…</p>
+        <form id="attempt" hidden>
+          <label>起始点的梯度 f′(x₀)<input id="derivative" type="number" step="any" required></label>
+          <label>更新后的位置 x₁<input id="next-x" type="number" step="any" required></label>
+          <button type="submit">提交作答</button>
+        </form>
+        <p id="feedback" role="status"></p>
+        <p id="error" role="alert"></p>
+      </section>
+    </div>
+    <div class="columns records">
+      <section><h2>最近作答</h2><ol id="history"></ol></section>
+      <section><h2>错题本</h2><ul id="notes"></ul></section>
+    </div>
+  </main>
+</body>
+</html>

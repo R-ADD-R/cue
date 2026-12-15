@@ -1,0 +1,187 @@
+{% load static %}
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CUE · 自学面板</title>
+  <link rel="stylesheet" href="{% static 'course_insight/self_study.css' %}">
+  <script src="{% static 'course_insight/self_study.js' %}" defer></script>
+  <script src="{% static 'course_insight/tutor_visuals.js' %}" defer></script>
+  <script src="{% static 'course_insight/tutor_workflow.js' %}" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell heading">
+      <div class="brand"><span class="mark" aria-hidden="true">C</span> CUE</div>
+      <div class="actions"><label class="workspace">学习主题 <select id="workspaces" aria-label="学习主题"></select></label>
+        <button type="button" class="secondary" id="add-space" hidden>新建主题</button></div>
+    </div>
+  </header>
+  <main class="shell">
+    <section id="empty" class="empty panel" hidden>
+      <h1>建立你的学习档案</h1>
+      <p>新建课程，从你的学习习惯、基础和目标开始。</p>
+      <form id="workspace-create" class="actions">
+        <input name="name" placeholder="例如：人工智能导论" aria-label="新建学习主题" maxlength="100" required>
+        <button>创建学习档案</button>
+      </form>
+      <div class="actions"><button id="demo" type="button" class="secondary">打开机器学习示例</button>
+        <button id="cancel-space" type="button" class="secondary" hidden>返回</button></div>
+    </section>
+    <div id="app" hidden>
+      <nav aria-label="自学面板">
+        <button data-view="profile" type="button">学习档案</button>
+        <button data-view="materials" type="button">资料梳理</button>
+        <button data-view="plan" type="button">课程计划</button>
+        <button data-view="tutor" type="button">互动学习</button>
+        <button data-view="quiz" type="button">出题摸底</button>
+      </nav>
+      <section id="plan" hidden>
+        <div class="intro"><h1>课程计划</h1><p>确认章节与时间后按知识点开始学习。作答与追问会更新节奏。</p></div>
+        <form id="plan-form" class="panel intake-grid">
+          <label>课题<input name="title" maxlength="100" required></label>
+          <label>学习周期（周）<input name="weeks" type="number" min="1" max="52" value="2" required></label>
+          <label class="wide">教材目录或知识点<textarea name="syllabus" maxlength="6000" rows="4" placeholder="每行填写一个知识点，也可以粘贴按章的目录"></textarea></label>
+          <div class="actions wide"><button>生成课程计划</button></div>
+        </form>
+        <div id="plan-content"></div>
+      </section>
+      <section id="tutor" hidden>
+        <div class="intro"><h1>互动学习</h1><p>沿着原对话继续学，切换到作业订正、笔记体检或出题。</p></div>
+        <div class="tutor-layout">
+          <aside class="panel">
+            <div class="actions"><button id="chat-new" type="button">新对话</button><label><input id="chat-archive-view" type="checkbox"> 看归档</label></div>
+            <form id="chat-search" class="file-list"><input name="q" placeholder="搜索对话" aria-label="搜索标题或提问" maxlength="100"></form>
+            <div id="chat-list" class="file-list"></div>
+          </aside>
+          <div class="panel">
+            <div id="chat-header" class="concept-header"></div>
+            <div id="chat-history" class="chat-history"></div>
+            <form id="chat-form" class="intake-grid">
+              <label>教学模式<select name="skill" id="skill-select"></select></label>
+              <label>附件页码（可选）<input name="page" type="number" min="1" max="9999" placeholder="PDF 或 PPTX"></label>
+              <label class="wide">你的问题或作答<textarea name="question" maxlength="6000" rows="3" placeholder="可输入问题，或使用 /study、/homework 等指令"></textarea></label>
+              <label class="wide">课件、作业、笔记或截图<input name="file" type="file" accept=".pdf,.pptx,.docx,.txt,.md,image/png,image/jpeg,image/webp"></label>
+              <div class="actions wide"><button>发送</button><button id="chat-practice" type="button" class="secondary">理解后练一组</button></div>
+            </form>
+            <div id="instant-practice"></div>
+          </div>
+        </div>
+      </section>
+      <section id="profile" hidden>
+        <div class="intro">
+          <h1>学习档案</h1>
+        </div>
+        <div class="panel profile-preferences">
+          <p id="intake-overview" hidden></p>
+          <details id="intake-panel">
+            <summary id="intake-heading">填写学习偏好</summary>
+            <form id="intake-form" class="intake-grid">
+              <label class="wide">学习目标<input name="goal" maxlength="400" placeholder="例如：期末前能自己做梯度下降计算题"></label>
+              <div class="intake-fields">
+                <label>当前基础<select name="foundation"><option value="beginning">刚入门</option><option value="developing">了解基本概念</option><option value="strong">能应用基本方法</option></select></label>
+                <label>每天学习时长（分钟）<input name="daily_minutes" type="number" min="5" max="480" value="40" required></label>
+              </div>
+              <div class="intake-fields">
+                <label>讲解偏好<select name="style"><option value="analogy">直观类比</option><option value="deduction">严谨推导</option><option value="guided">提示与追问</option></select></label>
+                <label>互动节奏<select name="pace"><option value="slow">小步讲解</option><option value="steady" selected>讲练适中</option><option value="fast">直达核心</option></select></label>
+              </div>
+              <details id="intake-extra" class="wide">
+                <summary>补充信息（可选）</summary>
+                <div class="intake-grid">
+                  <label>年级<input name="grade" maxlength="80"></label>
+                  <label>专业<input name="major" maxlength="100"></label>
+                  <label>已有成绩或自评<input name="prior_score" maxlength="150"></label>
+                  <label>常错知识点<textarea name="weak_areas" maxlength="600" rows="2"></textarea></label>
+                  <label class="wide">已学先修课程<textarea name="prerequisites" maxlength="800" rows="2"></textarea></label>
+                </div>
+              </details>
+              <div class="actions wide"><button>保存学习偏好</button></div>
+            </form>
+          </details>
+        </div>
+        <details class="panel" id="add-mistake">
+          <summary>导入错题</summary>
+          <form id="mistake-form" class="intake-grid">
+            <label>知识点（可选）<input name="topic" maxlength="100"></label>
+            <label>上传错题文档<input name="file" type="file" accept=".pdf,.txt,.md,.docx,.pptx"></label>
+            <label class="wide">或粘贴错题<textarea name="question" rows="2" maxlength="16000"></textarea></label>
+            <div class="wide"><button>记入学习档案</button></div>
+          </form>
+        </details>
+        <div class="profile-layout">
+          <div>
+            <h2>知识点概况</h2>
+            <div id="concepts" class="concepts"></div>
+            <details id="more-concepts" hidden>
+              <summary id="more-concepts-title"></summary>
+              <div id="remaining-concepts" class="concepts"></div>
+            </details>
+          </div>
+          <aside id="guide" class="panel guide" aria-labelledby="guide-label">
+            <h2 id="guide-label">接下来学什么</h2>
+            <h3 id="guide-title"></h3>
+            <p id="guide-reason"></p>
+            <button id="guide-open" type="button"></button>
+          </aside>
+        </div>
+      </section>
+      <section id="materials" hidden>
+        <div class="intro">
+          <h1>资料梳理</h1>
+          <p>按主题阅读要点，点开引用查看来自哪一页或哪一段。</p>
+        </div>
+        <div class="material-layout">
+          <aside class="panel file-panel">
+            <h2>学习资料</h2>
+            <form id="file-form" class="actions">
+              <input id="upload-file" type="file" name="file" accept=".pdf,.docx,.pptx,.txt,.md" required aria-label="选择学习资料">
+              <button type="submit">导入资料</button>
+            </form>
+            <div id="file-list" class="file-list"></div>
+          </aside>
+          <div id="file-outline" class="panel outline">
+            <h2 id="outline-title">选择一份资料</h2>
+            <p id="outline-mode"></p>
+            <div id="outline-actions" class="actions" hidden>
+              <button id="generate-outline" type="button">AI 梳理</button>
+              <a id="download">下载原文</a>
+            </div>
+            <div id="outline-topics" class="topic-list"></div>
+          </div>
+        </div>
+      </section>
+      <section id="quiz" hidden>
+        <div class="intro"><h1>出题摸底</h1><p>完成后可查看逐题反馈，学习档案会随作答更新。</p></div>
+        <div id="quiz-content" class="panel"></div>
+      </section>
+    </div>
+    <p id="notice" role="status" aria-live="polite"></p>
+  </main>
+
+  <dialog id="revision-dialog">
+    <form id="revision-form" aria-labelledby="revision-title">
+      <h2 id="revision-title">修订学习档案</h2>
+      <p id="revision-concept"></p>
+      <label>我的判断
+        <select name="state" required>
+          <option value="understood">已理解</option>
+          <option value="needs_review">还需复习</option>
+          <option value="misclassified">归类有误</option>
+        </select>
+      </label>
+      <label>修订理由（可选）
+        <textarea name="reason" rows="3" maxlength="500"></textarea>
+      </label>
+      <p class="muted">修订会调整后续学习建议。系统依据和原始成绩会保留。</p>
+      <p id="revision-error" role="alert"></p>
+      <div class="actions">
+        <button type="button" class="secondary" id="revision-cancel">取消</button>
+        <button type="button" class="secondary" id="revision-remove" hidden>撤回修订</button>
+        <button type="submit" id="revision-save">保存修订</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>

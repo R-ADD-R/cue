@@ -1,0 +1,8 @@
+packages:
+  - "."
+
+# BoardUI 的 docs 组件与 react-aria-components 各自锁了不同小版本的
+# @internationalized/date，导致 CalendarDate 的私有字段被当成两个类型。
+# 统一到一个版本，类型才对齐（pnpm 11 起 overrides 只认这个文件）。
+overrides:
+  "@internationalized/date": 3.12.4

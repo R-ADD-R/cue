@@ -1,0 +1,41 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+token.json
+
+# Runtime data and user content
+runtime/
+uploads/
+logs/
+*.db
+*.db-*
+*.sqlite*
+*.log
+/courseware/
+/output/
+
+# Dependencies and generated files
+node_modules/
+.next/
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.tsbuildinfo
+/frontend/next-env.d.ts
+*.egg-info/
+build/
+dist/
+out/
+.coverage
+
+# Desktop and editor data
+.DS_Store
+Thumbs.db
+desktop.ini

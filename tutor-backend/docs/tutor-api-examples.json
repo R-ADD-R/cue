@@ -1,0 +1,1880 @@
+{
+  "workspace": {
+    "course_id": "course_study_47ac7abb66c44bb583ba7c1dcd9916f2",
+    "class_id": "class_personal",
+    "name": "机器学习入门",
+    "base_url": "/api/v1/student/courses/course_study_47ac7abb66c44bb583ba7c1dcd9916f2/classes/class_personal",
+    "profile_url": "/api/v1/student/courses/course_study_47ac7abb66c44bb583ba7c1dcd9916f2/classes/class_personal/profile/",
+    "baseline_url": "/api/v1/student/courses/course_study_47ac7abb66c44bb583ba7c1dcd9916f2/classes/class_personal/baseline/"
+  },
+  "demo_baseline": {
+    "start": {
+      "history": [],
+      "flow_token": "<本次会话签发的令牌>",
+      "errors": {},
+      "ready": true,
+      "profile_url": "/api/v1/student/courses/course_study_47ac7abb66c44bb583ba7c1dcd9916f2/classes/class_personal/profile/"
+    },
+    "paper": {
+      "flow_token": "<本次会话签发的令牌>",
+      "submit_url": "/api/v1/student/courses/course_study_47ac7abb66c44bb583ba7c1dcd9916f2/classes/class_personal/assessments/paper_task_3e2781a8620045c86378a3b915a5bb69ec064fe342c051fad7dcac39467b03f7/submit/",
+      "errors": {},
+      "paper": {
+        "paper_id": "paper_task_3e2781a8620045c86378a3b915a5bb69ec064fe342c051fad7dcac39467b03f7",
+        "total_score": 9.0,
+        "sections": [
+          {
+            "name": "诊断测评",
+            "purpose": null,
+            "score": 9.0,
+            "items": [
+              {
+                "item_instance_id": "tutor-demo-q1_instance",
+                "stem": "用哪个数据集选择超参数？",
+                "max_score": 1.0,
+                "field_name": "answer_0c267b3f4dfaf109d0ccb2ce",
+                "input_type": "choice",
+                "options": [
+                  {
+                    "value": "A",
+                    "label": "A. 测试集"
+                  },
+                  {
+                    "value": "B",
+                    "label": "B. 训练集"
+                  },
+                  {
+                    "value": "C",
+                    "label": "C. 验证集"
+                  }
+                ]
+              },
+              {
+                "item_instance_id": "tutor-demo-q2_instance",
+                "stem": "拟合模型参数用哪个数据集？",
+                "max_score": 1.0,
+                "field_name": "answer_43d1a7fce730f3445bdec8c4",
+                "input_type": "choice",
+                "options": [
+                  {
+                    "value": "A",
+                    "label": "A. 测试集"
+                  },
+                  {
+                    "value": "B",
+                    "label": "B. 训练集"
+                  },
+                  {
+                    "value": "C",
+                    "label": "C. 验证集"
+                  }
+                ]
+              },
+              {
+                "item_instance_id": "tutor-demo-q3_instance",
+                "stem": "模型选择结束后哪个集合用于独立评估？",
+                "max_score": 1.0,
+                "field_name": "answer_b3e9b0fded1e41c7987652fc",
+                "input_type": "choice",
+                "options": [
+                  {
+                    "value": "A",
+                    "label": "A. 测试集"
+                  },
+                  {
+                    "value": "B",
+                    "label": "B. 训练集"
+                  },
+                  {
+                    "value": "C",
+                    "label": "C. 验证集"
+                  }
+                ]
+              },
+              {
+                "item_instance_id": "tutor-demo-q4_instance",
+                "stem": "训练表现很好，新数据表现差，最该排查什么？",
+                "max_score": 1.0,
+                "field_name": "answer_3e3429395aceb0fd7072f334",
+                "input_type": "choice",
+                "options": [
+                  {
+                    "value": "A",
+                    "label": "A. 标签完全正确"
+                  },
+                  {
+                    "value": "B",
+                    "label": "B. 训练集太容易加载"
+                  },
+                  {
+                    "value": "C",
+                    "label": "C. 过拟合"
+                  }
+                ]
+              },
+              {
+                "item_instance_id": "tutor-demo-q5_instance",
+                "stem": "哪个动作有助于发现泛化问题？",
+                "max_score": 1.0,
+                "field_name": "answer_fe5fa4f9a882c389a559aaac",
+                "input_type": "choice",
+                "options": [
+                  {
+                    "value": "A",
+                    "label": "A. 忽略新数据"
+                  },
+                  {
+                    "value": "B",
+                    "label": "B. 查看验证集表现"
+                  },
+                  {
+                    "value": "C",
+                    "label": "C. 只报告训练误差"
+                  }
+                ]
+              },
+              {
+                "item_instance_id": "tutor-demo-q6_instance",
+                "stem": "训练损失下降且验证损失上升，可能发生了什么？",
+                "max_score": 1.0,
+                "field_name": "answer_dddb908c52941cdd33204888",
+                "input_type": "choice",
+                "options": [
+                  {
+                    "value": "A",
+                    "label": "A. 过拟合"
+                  },
+                  {
+                    "value": "B",
+                    "label": "B. 数据文件损坏已确认"
+                  },
+                  {
+                    "value": "C",
+                    "label": "C. 测试准确率必然提高"
+                  }
+                ]
+              },
+              {
+                "item_instance_id": "tutor-demo-q7_instance",
+                "stem": "预测为正的样本中真实为正的比例叫什么？",
+                "max_score": 1.0,
+                "field_name": "answer_35cadb767b75d187e79e4727",
+                "input_type": "choice",
+                "options": [
+                  {
+                    "value": "A",
+                    "label": "A. 召回率"
+                  },
+                  {
+                    "value": "B",
+                    "label": "B. 训练轮数"
+                  },
+                  {
+                    "value": "C",
+                    "label": "C. 精确率"
+                  }
+                ]
+              },
+              {
+                "item_instance_id": "tutor-demo-q8_instance",
+                "stem": "真实为正的样本中被检出的比例叫什么？",
+                "max_score": 1.0,
+                "field_name": "answer_83a493b34c7d8008d634a0a3",
+                "input_type": "choice",
+                "options": [
+                  {
+                    "value": "A",
+                    "label": "A. 精确率"
+                  },
+                  {
+                    "value": "B",
+                    "label": "B. 召回率"
+                  },
+                  {
+                    "value": "C",
+                    "label": "C. 学习率"
+                  }
+                ]
+              },
+              {
+                "item_instance_id": "tutor-demo-q9_instance",
+                "stem": "特别在意漏检时应重点看哪个指标？",
+                "max_score": 1.0,
+                "field_name": "answer_0dfc484467dc91e6ca23ec48",
+                "input_type": "choice",
+                "options": [
+                  {
+                    "value": "A",
+                    "label": "A. 召回率"
+                  },
+                  {
+                    "value": "B",
+                    "label": "B. 权重总数"
+                  },
+                  {
+                    "value": "C",
+                    "label": "C. 预测次数"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "result": {
+      "status": "complete",
+      "result": {
+        "paper": {
+          "paper_id": "paper_task_3e2781a8620045c86378a3b915a5bb69ec064fe342c051fad7dcac39467b03f7",
+          "total_score": 9.0,
+          "sections": [
+            {
+              "name": "诊断测评",
+              "purpose": null,
+              "score": 9.0,
+              "items": [
+                {
+                  "item_instance_id": "tutor-demo-q1_instance",
+                  "stem": "用哪个数据集选择超参数？",
+                  "max_score": 1.0
+                },
+                {
+                  "item_instance_id": "tutor-demo-q2_instance",
+                  "stem": "拟合模型参数用哪个数据集？",
+                  "max_score": 1.0
+                },
+                {
+                  "item_instance_id": "tutor-demo-q3_instance",
+                  "stem": "模型选择结束后哪个集合用于独立评估？",
+                  "max_score": 1.0
+                },
+                {
+                  "item_instance_id": "tutor-demo-q4_instance",
+                  "stem": "训练表现很好，新数据表现差，最该排查什么？",
+                  "max_score": 1.0
+                },
+                {
+                  "item_instance_id": "tutor-demo-q5_instance",
+                  "stem": "哪个动作有助于发现泛化问题？",
+                  "max_score": 1.0
+                },
+                {
+                  "item_instance_id": "tutor-demo-q6_instance",
+                  "stem": "训练损失下降且验证损失上升，可能发生了什么？",
+                  "max_score": 1.0
+                },
+                {
+                  "item_instance_id": "tutor-demo-q7_instance",
+                  "stem": "预测为正的样本中真实为正的比例叫什么？",
+                  "max_score": 1.0
+                },
+                {
+                  "item_instance_id": "tutor-demo-q8_instance",
+                  "stem": "真实为正的样本中被检出的比例叫什么？",
+                  "max_score": 1.0
+                },
+                {
+                  "item_instance_id": "tutor-demo-q9_instance",
+                  "stem": "特别在意漏检时应重点看哪个指标？",
+                  "max_score": 1.0
+                }
+              ]
+            }
+          ]
+        },
+        "attempt_id": "attempt_82bc476b506309aa7ed6abb7c609340e3cbff0a5b061b8f730fdfcd398b628b0",
+        "total_score": 3.0,
+        "max_score": 9.0,
+        "audits": [
+          {
+            "audit_id": "audit_attempt_82bc476b506309aa7ed6abb7c609340e3cbff0a5b061b8f730fdfcd398b628b0_tutor-demo-q1_instance",
+            "audit_version": 1,
+            "item_instance_id": "tutor-demo-q1_instance",
+            "total_score": 0.0,
+            "max_score": 1.0,
+            "confidence": 1.0,
+            "review_status": "not_required",
+            "review_reasons": [],
+            "scoring_method": "rule",
+            "criteria": [
+              {
+                "criterion_id": "objective_tutor-demo-q1",
+                "score": 0.0,
+                "student_evidence": "A",
+                "course_evidence_id": "evidence-73",
+                "reason": "The normalized answer does not match the approved answer key."
+              }
+            ]
+          },
+          {
+            "audit_id": "audit_attempt_82bc476b506309aa7ed6abb7c609340e3cbff0a5b061b8f730fdfcd398b628b0_tutor-demo-q2_instance",
+            "audit_version": 1,
+            "item_instance_id": "tutor-demo-q2_instance",
+            "total_score": 0.0,
+            "max_score": 1.0,
+            "confidence": 1.0,
+            "review_status": "not_required",
+            "review_reasons": [],
+            "scoring_method": "rule",
+            "criteria": [
+              {
+                "criterion_id": "objective_tutor-demo-q2",
+                "score": 0.0,
+                "student_evidence": "A",
+                "course_evidence_id": "evidence-73",
+                "reason": "The normalized answer does not match the approved answer key."
+              }
+            ]
+          },
+          {
+            "audit_id": "audit_attempt_82bc476b506309aa7ed6abb7c609340e3cbff0a5b061b8f730fdfcd398b628b0_tutor-demo-q3_instance",
+            "audit_version": 1,
+            "item_instance_id": "tutor-demo-q3_instance",
+            "total_score": 1.0,
+            "max_score": 1.0,
+            "confidence": 1.0,
+            "review_status": "not_required",
+            "review_reasons": [],
+            "scoring_method": "rule",
+            "criteria": [
+              {
+                "criterion_id": "objective_tutor-demo-q3",
+                "score": 1.0,
+                "student_evidence": "A",
+                "course_evidence_id": "evidence-73",
+                "reason": "The normalized answer matches the approved answer key."
+              }
+            ]
+          },
+          {
+            "audit_id": "audit_attempt_82bc476b506309aa7ed6abb7c609340e3cbff0a5b061b8f730fdfcd398b628b0_tutor-demo-q4_instance",
+            "audit_version": 1,
+            "item_instance_id": "tutor-demo-q4_instance",
+            "total_score": 0.0,
+            "max_score": 1.0,
+            "confidence": 1.0,
+            "review_status": "not_required",
+            "review_reasons": [],
+            "scoring_method": "rule",
+            "criteria": [
+              {
+                "criterion_id": "objective_tutor-demo-q4",
+                "score": 0.0,
+                "student_evidence": "A",
+                "course_evidence_id": "evidence-74",
+                "reason": "The normalized answer does not match the approved answer key."
+              }
+            ]
+          },
+          {
+            "audit_id": "audit_attempt_82bc476b506309aa7ed6abb7c609340e3cbff0a5b061b8f730fdfcd398b628b0_tutor-demo-q5_instance",
+            "audit_version": 1,
+            "item_instance_id": "tutor-demo-q5_instance",
+            "total_score": 0.0,
+            "max_score": 1.0,
+            "confidence": 1.0,
+            "review_status": "not_required",
+            "review_reasons": [],
+            "scoring_method": "rule",
+            "criteria": [
+              {
+                "criterion_id": "objective_tutor-demo-q5",
+                "score": 0.0,
+                "student_evidence": "A",
+                "course_evidence_id": "evidence-74",
+                "reason": "The normalized answer does not match the approved answer key."
+              }
+            ]
+          },
+          {
+            "audit_id": "audit_attempt_82bc476b506309aa7ed6abb7c609340e3cbff0a5b061b8f730fdfcd398b628b0_tutor-demo-q6_instance",
+            "audit_version": 1,
+            "item_instance_id": "tutor-demo-q6_instance",
+            "total_score": 1.0,
+            "max_score": 1.0,
+            "confidence": 1.0,
+            "review_status": "not_required",
+            "review_reasons": [],
+            "scoring_method": "rule",
+            "criteria": [
+              {
+                "criterion_id": "objective_tutor-demo-q6",
+                "score": 1.0,
+                "student_evidence": "A",
+                "course_evidence_id": "evidence-74",
+                "reason": "The normalized answer matches the approved answer key."
+              }
+            ]
+          },
+          {
+            "audit_id": "audit_attempt_82bc476b506309aa7ed6abb7c609340e3cbff0a5b061b8f730fdfcd398b628b0_tutor-demo-q7_instance",
+            "audit_version": 1,
+            "item_instance_id": "tutor-demo-q7_instance",
+            "total_score": 0.0,
+            "max_score": 1.0,
+            "confidence": 1.0,
+            "review_status": "not_required",
+            "review_reasons": [],
+            "scoring_method": "rule",
+            "criteria": [
+              {
+                "criterion_id": "objective_tutor-demo-q7",
+                "score": 0.0,
+                "student_evidence": "A",
+                "course_evidence_id": "evidence-75",
+                "reason": "The normalized answer does not match the approved answer key."
+              }
+            ]
+          },
+          {
+            "audit_id": "audit_attempt_82bc476b506309aa7ed6abb7c609340e3cbff0a5b061b8f730fdfcd398b628b0_tutor-demo-q8_instance",
+            "audit_version": 1,
+            "item_instance_id": "tutor-demo-q8_instance",
+            "total_score": 0.0,
+            "max_score": 1.0,
+            "confidence": 1.0,
+            "review_status": "not_required",
+            "review_reasons": [],
+            "scoring_method": "rule",
+            "criteria": [
+              {
+                "criterion_id": "objective_tutor-demo-q8",
+                "score": 0.0,
+                "student_evidence": "A",
+                "course_evidence_id": "evidence-75",
+                "reason": "The normalized answer does not match the approved answer key."
+              }
+            ]
+          },
+          {
+            "audit_id": "audit_attempt_82bc476b506309aa7ed6abb7c609340e3cbff0a5b061b8f730fdfcd398b628b0_tutor-demo-q9_instance",
+            "audit_version": 1,
+            "item_instance_id": "tutor-demo-q9_instance",
+            "total_score": 1.0,
+            "max_score": 1.0,
+            "confidence": 1.0,
+            "review_status": "not_required",
+            "review_reasons": [],
+            "scoring_method": "rule",
+            "criteria": [
+              {
+                "criterion_id": "objective_tutor-demo-q9",
+                "score": 1.0,
+                "student_evidence": "A",
+                "course_evidence_id": "evidence-75",
+                "reason": "The normalized answer matches the approved answer key."
+              }
+            ]
+          }
+        ],
+        "feedback": {
+          "message": "请把自己的解题过程与下方课程原文进行对照：先判断哪个条件应优先应用，再说明下一步需要修改什么。",
+          "rubric_feedback": [],
+          "missing_concept_names": [
+            "数据划分",
+            "过拟合",
+            "分类评估"
+          ],
+          "citations": [
+            {
+              "label": "source-version-823baa4d-4339-4d66-b61a-010020a1f14c@paragraph:1",
+              "quote": "证据摘录暂不展示"
+            },
+            {
+              "label": "source-version-823baa4d-4339-4d66-b61a-010020a1f14c@paragraph:3",
+              "quote": "证据摘录暂不展示"
+            },
+            {
+              "label": "source-version-823baa4d-4339-4d66-b61a-010020a1f14c@paragraph:2",
+              "quote": "证据摘录暂不展示"
+            }
+          ],
+          "next_practice_labels": [
+            "“数据划分”专项练习",
+            "“过拟合”专项练习",
+            "“分类评估”专项练习"
+          ],
+          "correction_note": "尚未订正",
+          "item_notes": []
+        },
+        "score_pending_rescore": false,
+        "correction_available": true
+      },
+      "questions": [
+        {
+          "item_instance_id": "tutor-demo-q1_instance",
+          "stem": "用哪个数据集选择超参数？",
+          "options": [
+            [
+              "A",
+              "测试集"
+            ],
+            [
+              "B",
+              "训练集"
+            ],
+            [
+              "C",
+              "验证集"
+            ]
+          ],
+          "concept_names": [
+            "数据划分"
+          ],
+          "correct_answer": "C",
+          "source_blocks": [
+            {
+              "file_name": "机器学习入门讲义.txt",
+              "locator": "paragraph:1",
+              "text": "训练集用于拟合参数，验证集用于选择设置，测试集用于最终的独立评估。"
+            }
+          ],
+          "qa_prompt": "请检索当前课程原文并分析这道题。题目：用哪个数据集选择超参数？；选项：A. 测试集；B. 训练集；C. 验证集；正确答案：C；涉及知识点：数据划分。",
+          "student_answer": "A",
+          "student_score": 0.0,
+          "max_score": 1.0,
+          "requires_ai_assessment": false,
+          "ai_assessment": "",
+          "ai_confidence": null,
+          "teacher_note": "",
+          "qa_token": "<本次会话签发的令牌>"
+        },
+        {
+          "item_instance_id": "tutor-demo-q2_instance",
+          "stem": "拟合模型参数用哪个数据集？",
+          "options": [
+            [
+              "A",
+              "测试集"
+            ],
+            [
+              "B",
+              "训练集"
+            ],
+            [
+              "C",
+              "验证集"
+            ]
+          ],
+          "concept_names": [
+            "数据划分"
+          ],
+          "correct_answer": "B",
+          "source_blocks": [
+            {
+              "file_name": "机器学习入门讲义.txt",
+              "locator": "paragraph:1",
+              "text": "训练集用于拟合参数，验证集用于选择设置，测试集用于最终的独立评估。"
+            }
+          ],
+          "qa_prompt": "请检索当前课程原文并分析这道题。题目：拟合模型参数用哪个数据集？；选项：A. 测试集；B. 训练集；C. 验证集；正确答案：B；涉及知识点：数据划分。",
+          "student_answer": "A",
+          "student_score": 0.0,
+          "max_score": 1.0,
+          "requires_ai_assessment": false,
+          "ai_assessment": "",
+          "ai_confidence": null,
+          "teacher_note": "",
+          "qa_token": "<本次会话签发的令牌>"
+        },
+        {
+          "item_instance_id": "tutor-demo-q3_instance",
+          "stem": "模型选择结束后哪个集合用于独立评估？",
+          "options": [
+            [
+              "A",
+              "测试集"
+            ],
+            [
+              "B",
+              "训练集"
+            ],
+            [
+              "C",
+              "验证集"
+            ]
+          ],
+          "concept_names": [
+            "数据划分"
+          ],
+          "correct_answer": "A",
+          "source_blocks": [
+            {
+              "file_name": "机器学习入门讲义.txt",
+              "locator": "paragraph:1",
+              "text": "训练集用于拟合参数，验证集用于选择设置，测试集用于最终的独立评估。"
+            }
+          ],
+          "qa_prompt": "请检索当前课程原文并分析这道题。题目：模型选择结束后哪个集合用于独立评估？；选项：A. 测试集；B. 训练集；C. 验证集；正确答案：A；涉及知识点：数据划分。",
+          "student_answer": "A",
+          "student_score": 1.0,
+          "max_score": 1.0,
+          "requires_ai_assessment": false,
+          "ai_assessment": "",
+          "ai_confidence": null,
+          "teacher_note": "",
+          "qa_token": "<本次会话签发的令牌>"
+        },
+        {
+          "item_instance_id": "tutor-demo-q4_instance",
+          "stem": "训练表现很好，新数据表现差，最该排查什么？",
+          "options": [
+            [
+              "A",
+              "标签完全正确"
+            ],
+            [
+              "B",
+              "训练集太容易加载"
+            ],
+            [
+              "C",
+              "过拟合"
+            ]
+          ],
+          "concept_names": [
+            "过拟合"
+          ],
+          "correct_answer": "C",
+          "source_blocks": [
+            {
+              "file_name": "机器学习入门讲义.txt",
+              "locator": "paragraph:2",
+              "text": "模型对训练数据表现很好，却在未见数据上表现差，可能是过拟合。"
+            }
+          ],
+          "qa_prompt": "请检索当前课程原文并分析这道题。题目：训练表现很好，新数据表现差，最该排查什么？；选项：A. 标签完全正确；B. 训练集太容易加载；C. 过拟合；正确答案：C；涉及知识点：过拟合。",
+          "student_answer": "A",
+          "student_score": 0.0,
+          "max_score": 1.0,
+          "requires_ai_assessment": false,
+          "ai_assessment": "",
+          "ai_confidence": null,
+          "teacher_note": "",
+          "qa_token": "<本次会话签发的令牌>"
+        },
+        {
+          "item_instance_id": "tutor-demo-q5_instance",
+          "stem": "哪个动作有助于发现泛化问题？",
+          "options": [
+            [
+              "A",
+              "忽略新数据"
+            ],
+            [
+              "B",
+              "查看验证集表现"
+            ],
+            [
+              "C",
+              "只报告训练误差"
+            ]
+          ],
+          "concept_names": [
+            "过拟合"
+          ],
+          "correct_answer": "B",
+          "source_blocks": [
+            {
+              "file_name": "机器学习入门讲义.txt",
+              "locator": "paragraph:2",
+              "text": "模型对训练数据表现很好，却在未见数据上表现差，可能是过拟合。"
+            }
+          ],
+          "qa_prompt": "请检索当前课程原文并分析这道题。题目：哪个动作有助于发现泛化问题？；选项：A. 忽略新数据；B. 查看验证集表现；C. 只报告训练误差；正确答案：B；涉及知识点：过拟合。",
+          "student_answer": "A",
+          "student_score": 0.0,
+          "max_score": 1.0,
+          "requires_ai_assessment": false,
+          "ai_assessment": "",
+          "ai_confidence": null,
+          "teacher_note": "",
+          "qa_token": "<本次会话签发的令牌>"
+        },
+        {
+          "item_instance_id": "tutor-demo-q6_instance",
+          "stem": "训练损失下降且验证损失上升，可能发生了什么？",
+          "options": [
+            [
+              "A",
+              "过拟合"
+            ],
+            [
+              "B",
+              "数据文件损坏已确认"
+            ],
+            [
+              "C",
+              "测试准确率必然提高"
+            ]
+          ],
+          "concept_names": [
+            "过拟合"
+          ],
+          "correct_answer": "A",
+          "source_blocks": [
+            {
+              "file_name": "机器学习入门讲义.txt",
+              "locator": "paragraph:2",
+              "text": "模型对训练数据表现很好，却在未见数据上表现差，可能是过拟合。"
+            }
+          ],
+          "qa_prompt": "请检索当前课程原文并分析这道题。题目：训练损失下降且验证损失上升，可能发生了什么？；选项：A. 过拟合；B. 数据文件损坏已确认；C. 测试准确率必然提高；正确答案：A；涉及知识点：过拟合。",
+          "student_answer": "A",
+          "student_score": 1.0,
+          "max_score": 1.0,
+          "requires_ai_assessment": false,
+          "ai_assessment": "",
+          "ai_confidence": null,
+          "teacher_note": "",
+          "qa_token": "<本次会话签发的令牌>"
+        },
+        {
+          "item_instance_id": "tutor-demo-q7_instance",
+          "stem": "预测为正的样本中真实为正的比例叫什么？",
+          "options": [
+            [
+              "A",
+              "召回率"
+            ],
+            [
+              "B",
+              "训练轮数"
+            ],
+            [
+              "C",
+              "精确率"
+            ]
+          ],
+          "concept_names": [
+            "分类评估"
+          ],
+          "correct_answer": "C",
+          "source_blocks": [
+            {
+              "file_name": "机器学习入门讲义.txt",
+              "locator": "paragraph:3",
+              "text": "精确率关注预测为正的样本中有多少真实为正。召回率关注真实为正的样本中有多少被检出。"
+            }
+          ],
+          "qa_prompt": "请检索当前课程原文并分析这道题。题目：预测为正的样本中真实为正的比例叫什么？；选项：A. 召回率；B. 训练轮数；C. 精确率；正确答案：C；涉及知识点：分类评估。",
+          "student_answer": "A",
+          "student_score": 0.0,
+          "max_score": 1.0,
+          "requires_ai_assessment": false,
+          "ai_assessment": "",
+          "ai_confidence": null,
+          "teacher_note": "",
+          "qa_token": "<本次会话签发的令牌>"
+        },
+        {
+          "item_instance_id": "tutor-demo-q8_instance",
+          "stem": "真实为正的样本中被检出的比例叫什么？",
+          "options": [
+            [
+              "A",
+              "精确率"
+            ],
+            [
+              "B",
+              "召回率"
+            ],
+            [
+              "C",
+              "学习率"
+            ]
+          ],
+          "concept_names": [
+            "分类评估"
+          ],
+          "correct_answer": "B",
+          "source_blocks": [
+            {
+              "file_name": "机器学习入门讲义.txt",
+              "locator": "paragraph:3",
+              "text": "精确率关注预测为正的样本中有多少真实为正。召回率关注真实为正的样本中有多少被检出。"
+            }
+          ],
+          "qa_prompt": "请检索当前课程原文并分析这道题。题目：真实为正的样本中被检出的比例叫什么？；选项：A. 精确率；B. 召回率；C. 学习率；正确答案：B；涉及知识点：分类评估。",
+          "student_answer": "A",
+          "student_score": 0.0,
+          "max_score": 1.0,
+          "requires_ai_assessment": false,
+          "ai_assessment": "",
+          "ai_confidence": null,
+          "teacher_note": "",
+          "qa_token": "<本次会话签发的令牌>"
+        },
+        {
+          "item_instance_id": "tutor-demo-q9_instance",
+          "stem": "特别在意漏检时应重点看哪个指标？",
+          "options": [
+            [
+              "A",
+              "召回率"
+            ],
+            [
+              "B",
+              "权重总数"
+            ],
+            [
+              "C",
+              "预测次数"
+            ]
+          ],
+          "concept_names": [
+            "分类评估"
+          ],
+          "correct_answer": "A",
+          "source_blocks": [
+            {
+              "file_name": "机器学习入门讲义.txt",
+              "locator": "paragraph:3",
+              "text": "精确率关注预测为正的样本中有多少真实为正。召回率关注真实为正的样本中有多少被检出。"
+            }
+          ],
+          "qa_prompt": "请检索当前课程原文并分析这道题。题目：特别在意漏检时应重点看哪个指标？；选项：A. 召回率；B. 权重总数；C. 预测次数；正确答案：A；涉及知识点：分类评估。",
+          "student_answer": "A",
+          "student_score": 1.0,
+          "max_score": 1.0,
+          "requires_ai_assessment": false,
+          "ai_assessment": "",
+          "ai_confidence": null,
+          "teacher_note": "",
+          "qa_token": "<本次会话签发的令牌>"
+        }
+      ],
+      "feedback_url": "/api/v1/student/courses/course_study_47ac7abb66c44bb583ba7c1dcd9916f2/classes/class_personal/feedback/paper_task_3e2781a8620045c86378a3b915a5bb69ec064fe342c051fad7dcac39467b03f7/?flow=<本次流程令牌>",
+      "profile_url": "/api/v1/student/courses/course_study_47ac7abb66c44bb583ba7c1dcd9916f2/classes/class_personal/profile/"
+    },
+    "feedback": {
+      "status": "complete",
+      "feedback": {
+        "message": "请把自己的解题过程与下方课程原文进行对照：先判断哪个条件应优先应用，再说明下一步需要修改什么。",
+        "rubric_feedback": [],
+        "missing_concept_names": [
+          "数据划分",
+          "过拟合",
+          "分类评估"
+        ],
+        "citations": [
+          {
+            "label": "source-version-823baa4d-4339-4d66-b61a-010020a1f14c@paragraph:1",
+            "quote": "证据摘录暂不展示"
+          },
+          {
+            "label": "source-version-823baa4d-4339-4d66-b61a-010020a1f14c@paragraph:3",
+            "quote": "证据摘录暂不展示"
+          },
+          {
+            "label": "source-version-823baa4d-4339-4d66-b61a-010020a1f14c@paragraph:2",
+            "quote": "证据摘录暂不展示"
+          }
+        ],
+        "next_practice_labels": [
+          "“数据划分”专项练习",
+          "“过拟合”专项练习",
+          "“分类评估”专项练习"
+        ],
+        "correction_note": "尚未订正",
+        "item_notes": [
+          {
+            "item_instance_id": "tutor-demo-q1_instance",
+            "status": "尚未订正"
+          },
+          {
+            "item_instance_id": "tutor-demo-q2_instance",
+            "status": "尚未订正"
+          },
+          {
+            "item_instance_id": "tutor-demo-q4_instance",
+            "status": "尚未订正"
+          },
+          {
+            "item_instance_id": "tutor-demo-q5_instance",
+            "status": "尚未订正"
+          },
+          {
+            "item_instance_id": "tutor-demo-q7_instance",
+            "status": "尚未订正"
+          },
+          {
+            "item_instance_id": "tutor-demo-q8_instance",
+            "status": "尚未订正"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "item_instance_id": "tutor-demo-q1_instance",
+          "stem": "用哪个数据集选择超参数？",
+          "options": [
+            [
+              "A",
+              "测试集"
+            ],
+            [
+              "B",
+              "训练集"
+            ],
+            [
+              "C",
+              "验证集"
+            ]
+          ],
+          "concept_names": [
+            "数据划分"
+          ],
+          "correct_answer": "C",
+          "source_blocks": [
+            {
+              "file_name": "机器学习入门讲义.txt",
+              "locator": "paragraph:1",
+              "text": "训练集用于拟合参数，验证集用于选择设置，测试集用于最终的独立评估。"
+            }
+          ],
+          "qa_prompt": "请检索当前课程原文并分析这道题。题目：用哪个数据集选择超参数？；选项：A. 测试集；B. 训练集；C. 验证集；正确答案：C；涉及知识点：数据划分。",
+          "student_answer": "A",
+          "student_score": 0.0,
+          "max_score": 1.0,
+          "requires_ai_assessment": false,
+          "ai_assessment": "",
+          "ai_confidence": null,
+          "teacher_note": "",
+          "qa_token": "<本次会话签发的令牌>"
+        },
+        {
+          "item_instance_id": "tutor-demo-q2_instance",
+          "stem": "拟合模型参数用哪个数据集？",
+          "options": [
+            [
+              "A",
+              "测试集"
+            ],
+            [
+              "B",
+              "训练集"
+            ],
+            [
+              "C",
+              "验证集"
+            ]
+          ],
+          "concept_names": [
+            "数据划分"
+          ],
+          "correct_answer": "B",
+          "source_blocks": [
+            {
+              "file_name": "机器学习入门讲义.txt",
+              "locator": "paragraph:1",
+              "text": "训练集用于拟合参数，验证集用于选择设置，测试集用于最终的独立评估。"
+            }
+          ],
+          "qa_prompt": "请检索当前课程原文并分析这道题。题目：拟合模型参数用哪个数据集？；选项：A. 测试集；B. 训练集；C. 验证集；正确答案：B；涉及知识点：数据划分。",
+          "student_answer": "A",
+          "student_score": 0.0,
+          "max_score": 1.0,
+          "requires_ai_assessment": false,
+          "ai_assessment": "",
+          "ai_confidence": null,
+          "teacher_note": "",
+          "qa_token": "<本次会话签发的令牌>"
+        },
+        {
+          "item_instance_id": "tutor-demo-q3_instance",
+          "stem": "模型选择结束后哪个集合用于独立评估？",
+          "options": [
+            [
+              "A",
+              "测试集"
+            ],
+            [
+              "B",
+              "训练集"
+            ],
+            [
+              "C",
+              "验证集"
+            ]
+          ],
+          "concept_names": [
+            "数据划分"
+          ],
+          "correct_answer": "A",
+          "source_blocks": [
+            {
+              "file_name": "机器学习入门讲义.txt",
+              "locator": "paragraph:1",
+              "text": "训练集用于拟合参数，验证集用于选择设置，测试集用于最终的独立评估。"
+            }
+          ],
+          "qa_prompt": "请检索当前课程原文并分析这道题。题目：模型选择结束后哪个集合用于独立评估？；选项：A. 测试集；B. 训练集；C. 验证集；正确答案：A；涉及知识点：数据划分。",
+          "student_answer": "A",
+          "student_score": 1.0,
+          "max_score": 1.0,
+          "requires_ai_assessment": false,
+          "ai_assessment": "",
+          "ai_confidence": null,
+          "teacher_note": "",
+          "qa_token": "<本次会话签发的令牌>"
+        },
+        {
+          "item_instance_id": "tutor-demo-q4_instance",
+          "stem": "训练表现很好，新数据表现差，最该排查什么？",
+          "options": [
+            [
+              "A",
+              "标签完全正确"
+            ],
+            [
+              "B",
+              "训练集太容易加载"
+            ],
+            [
+              "C",
+              "过拟合"
+            ]
+          ],
+          "concept_names": [
+            "过拟合"
+          ],
+          "correct_answer": "C",
+          "source_blocks": [
+            {
+              "file_name": "机器学习入门讲义.txt",
+              "locator": "paragraph:2",
+              "text": "模型对训练数据表现很好，却在未见数据上表现差，可能是过拟合。"
+            }
+          ],
+          "qa_prompt": "请检索当前课程原文并分析这道题。题目：训练表现很好，新数据表现差，最该排查什么？；选项：A. 标签完全正确；B. 训练集太容易加载；C. 过拟合；正确答案：C；涉及知识点：过拟合。",
+          "student_answer": "A",
+          "student_score": 0.0,
+          "max_score": 1.0,
+          "requires_ai_assessment": false,
+          "ai_assessment": "",
+          "ai_confidence": null,
+          "teacher_note": "",
+          "qa_token": "<本次会话签发的令牌>"
+        },
+        {
+          "item_instance_id": "tutor-demo-q5_instance",
+          "stem": "哪个动作有助于发现泛化问题？",
+          "options": [
+            [
+              "A",
+              "忽略新数据"
+            ],
+            [
+              "B",
+              "查看验证集表现"
+            ],
+            [
+              "C",
+              "只报告训练误差"
+            ]
+          ],
+          "concept_names": [
+            "过拟合"
+          ],
+          "correct_answer": "B",
+          "source_blocks": [
+            {
+              "file_name": "机器学习入门讲义.txt",
+              "locator": "paragraph:2",
+              "text": "模型对训练数据表现很好，却在未见数据上表现差，可能是过拟合。"
+            }
+          ],
+          "qa_prompt": "请检索当前课程原文并分析这道题。题目：哪个动作有助于发现泛化问题？；选项：A. 忽略新数据；B. 查看验证集表现；C. 只报告训练误差；正确答案：B；涉及知识点：过拟合。",
+          "student_answer": "A",
+          "student_score": 0.0,
+          "max_score": 1.0,
+          "requires_ai_assessment": false,
+          "ai_assessment": "",
+          "ai_confidence": null,
+          "teacher_note": "",
+          "qa_token": "<本次会话签发的令牌>"
+        },
+        {
+          "item_instance_id": "tutor-demo-q6_instance",
+          "stem": "训练损失下降且验证损失上升，可能发生了什么？",
+          "options": [
+            [
+              "A",
+              "过拟合"
+            ],
+            [
+              "B",
+              "数据文件损坏已确认"
+            ],
+            [
+              "C",
+              "测试准确率必然提高"
+            ]
+          ],
+          "concept_names": [
+            "过拟合"
+          ],
+          "correct_answer": "A",
+          "source_blocks": [
+            {
+              "file_name": "机器学习入门讲义.txt",
+              "locator": "paragraph:2",
+              "text": "模型对训练数据表现很好，却在未见数据上表现差，可能是过拟合。"
+            }
+          ],
+          "qa_prompt": "请检索当前课程原文并分析这道题。题目：训练损失下降且验证损失上升，可能发生了什么？；选项：A. 过拟合；B. 数据文件损坏已确认；C. 测试准确率必然提高；正确答案：A；涉及知识点：过拟合。",
+          "student_answer": "A",
+          "student_score": 1.0,
+          "max_score": 1.0,
+          "requires_ai_assessment": false,
+          "ai_assessment": "",
+          "ai_confidence": null,
+          "teacher_note": "",
+          "qa_token": "<本次会话签发的令牌>"
+        },
+        {
+          "item_instance_id": "tutor-demo-q7_instance",
+          "stem": "预测为正的样本中真实为正的比例叫什么？",
+          "options": [
+            [
+              "A",
+              "召回率"
+            ],
+            [
+              "B",
+              "训练轮数"
+            ],
+            [
+              "C",
+              "精确率"
+            ]
+          ],
+          "concept_names": [
+            "分类评估"
+          ],
+          "correct_answer": "C",
+          "source_blocks": [
+            {
+              "file_name": "机器学习入门讲义.txt",
+              "locator": "paragraph:3",
+              "text": "精确率关注预测为正的样本中有多少真实为正。召回率关注真实为正的样本中有多少被检出。"
+            }
+          ],
+          "qa_prompt": "请检索当前课程原文并分析这道题。题目：预测为正的样本中真实为正的比例叫什么？；选项：A. 召回率；B. 训练轮数；C. 精确率；正确答案：C；涉及知识点：分类评估。",
+          "student_answer": "A",
+          "student_score": 0.0,
+          "max_score": 1.0,
+          "requires_ai_assessment": false,
+          "ai_assessment": "",
+          "ai_confidence": null,
+          "teacher_note": "",
+          "qa_token": "<本次会话签发的令牌>"
+        },
+        {
+          "item_instance_id": "tutor-demo-q8_instance",
+          "stem": "真实为正的样本中被检出的比例叫什么？",
+          "options": [
+            [
+              "A",
+              "精确率"
+            ],
+            [
+              "B",
+              "召回率"
+            ],
+            [
+              "C",
+              "学习率"
+            ]
+          ],
+          "concept_names": [
+            "分类评估"
+          ],
+          "correct_answer": "B",
+          "source_blocks": [
+            {
+              "file_name": "机器学习入门讲义.txt",
+              "locator": "paragraph:3",
+              "text": "精确率关注预测为正的样本中有多少真实为正。召回率关注真实为正的样本中有多少被检出。"
+            }
+          ],
+          "qa_prompt": "请检索当前课程原文并分析这道题。题目：真实为正的样本中被检出的比例叫什么？；选项：A. 精确率；B. 召回率；C. 学习率；正确答案：B；涉及知识点：分类评估。",
+          "student_answer": "A",
+          "student_score": 0.0,
+          "max_score": 1.0,
+          "requires_ai_assessment": false,
+          "ai_assessment": "",
+          "ai_confidence": null,
+          "teacher_note": "",
+          "qa_token": "<本次会话签发的令牌>"
+        },
+        {
+          "item_instance_id": "tutor-demo-q9_instance",
+          "stem": "特别在意漏检时应重点看哪个指标？",
+          "options": [
+            [
+              "A",
+              "召回率"
+            ],
+            [
+              "B",
+              "权重总数"
+            ],
+            [
+              "C",
+              "预测次数"
+            ]
+          ],
+          "concept_names": [
+            "分类评估"
+          ],
+          "correct_answer": "A",
+          "source_blocks": [
+            {
+              "file_name": "机器学习入门讲义.txt",
+              "locator": "paragraph:3",
+              "text": "精确率关注预测为正的样本中有多少真实为正。召回率关注真实为正的样本中有多少被检出。"
+            }
+          ],
+          "qa_prompt": "请检索当前课程原文并分析这道题。题目：特别在意漏检时应重点看哪个指标？；选项：A. 召回率；B. 权重总数；C. 预测次数；正确答案：A；涉及知识点：分类评估。",
+          "student_answer": "A",
+          "student_score": 1.0,
+          "max_score": 1.0,
+          "requires_ai_assessment": false,
+          "ai_assessment": "",
+          "ai_confidence": null,
+          "teacher_note": "",
+          "qa_token": "<本次会话签发的令牌>"
+        }
+      ]
+    }
+  },
+  "own_workspace": {
+    "course_id": "course_study_c34d0ea9eecb4881864577f8d612c615",
+    "class_id": "class_personal",
+    "name": "思想实验示例",
+    "base_url": "/api/v1/student/courses/course_study_c34d0ea9eecb4881864577f8d612c615/classes/class_personal",
+    "profile_url": "/api/v1/student/courses/course_study_c34d0ea9eecb4881864577f8d612c615/classes/class_personal/profile/",
+    "baseline_url": "/api/v1/student/courses/course_study_c34d0ea9eecb4881864577f8d612c615/classes/class_personal/baseline/"
+  },
+  "first_portrait_from_mistakes": {
+    "questionnaire": {},
+    "settings": {
+      "goal": "",
+      "notes": "",
+      "focus_topics": []
+    },
+    "imported_mistakes": [
+      {
+        "id": "38e06422-6caf-48e4-af33-605cc071bfb7",
+        "topic": "训练集",
+        "question": "[paragraph:1;lines:1-1] 将验证集错误地用于最终评估。",
+        "file_name": "mistakes.txt",
+        "locator": "paragraph:1;lines:1-1",
+        "created_at": "2026-12-12T12:31:20.269Z"
+      },
+      {
+        "id": "4f4534a5-f34a-44d9-9618-cd1966f4dec7",
+        "topic": "训练集",
+        "question": "我混淆了训练和测试数据。",
+        "file_name": "",
+        "locator": "",
+        "created_at": "2026-12-12T12:31:20.233Z"
+      }
+    ],
+    "mistake_topics": [
+      {
+        "topic": "训练集",
+        "count": 2
+      }
+    ],
+    "ready": true,
+    "mastery": {
+      "ready": false,
+      "message": "完成一次摸底后可查看知识点掌握度。",
+      "mastered": [],
+      "consolidating": [],
+      "priority_support": [],
+      "next_practice_concept_ids": [],
+      "next_practice_names": [],
+      "progress": [],
+      "unseen": []
+    },
+    "concept_cards": [
+      {
+        "key": "topic-d633ed1dfd135aa6775eeb413c34b66a046e12028c0a0ff5e210f9eded7f8097",
+        "name": "训练集",
+        "system_state": "imported_mistakes",
+        "mastery": null,
+        "attempted_count": 0,
+        "correct_count": 0,
+        "mistake_ids": [
+          "38e06422-6caf-48e4-af33-605cc071bfb7",
+          "4f4534a5-f34a-44d9-9618-cd1966f4dec7"
+        ],
+        "practice_attempts": 0,
+        "revision": null
+      }
+    ],
+    "revision_url": "/api/v1/student/courses/course_study_c34d0ea9eecb4881864577f8d612c615/classes/class_personal/profile/revisions/",
+    "intake_url": "/api/v1/student/courses/course_study_c34d0ea9eecb4881864577f8d612c615/classes/class_personal/intake/",
+    "next_step": {
+      "kind": "review_concept",
+      "title": "复习训练集",
+      "topic": "训练集",
+      "reason": "你有 2 条相关错题。",
+      "prompt": "试着解释训练集，并指出你最容易混淆的地方。",
+      "steps": [
+        "回看讲义原文",
+        "找出错题里最早出错的一步",
+        "用一道新题检查是否理解"
+      ],
+      "action_url": "/api/v1/student/courses/course_study_c34d0ea9eecb4881864577f8d612c615/classes/class_personal/files/",
+      "target_key": "topic-d633ed1dfd135aa6775eeb413c34b66a046e12028c0a0ff5e210f9eded7f8097"
+    },
+    "history": [],
+    "evidence_types": [
+      "imported_mistakes"
+    ]
+  },
+  "uploaded_mistake": {
+    "imported": [
+      {
+        "id": "38e06422-6caf-48e4-af33-605cc071bfb7",
+        "topic": "训练集",
+        "question": "[paragraph:1;lines:1-1] 将验证集错误地用于最终评估。",
+        "file_name": "mistakes.txt",
+        "locator": "paragraph:1;lines:1-1",
+        "created_at": "2026-12-12T12:31:20.269Z"
+      }
+    ],
+    "profile_url": "/api/v1/student/courses/course_study_c34d0ea9eecb4881864577f8d612c615/classes/class_personal/profile/"
+  },
+  "uploaded_material": {
+    "id": "e663348f-b6f4-497d-a093-c82d9f08f946",
+    "name": "notes.txt",
+    "outline_url": "/api/v1/student/courses/course_study_c34d0ea9eecb4881864577f8d612c615/classes/class_personal/files/e663348f-b6f4-497d-a093-c82d9f08f946/outline/",
+    "download_url": "/api/v1/student/courses/course_study_c34d0ea9eecb4881864577f8d612c615/classes/class_personal/files/e663348f-b6f4-497d-a093-c82d9f08f946/download/"
+  },
+  "material_outline": {
+    "file_name": "notes.txt",
+    "mode": "local",
+    "can_generate": false,
+    "topics": [
+      {
+        "title": "训练集:用于拟合模型的内部参数。",
+        "summary": "",
+        "sources": [
+          {
+            "id": "chunk_94a7e82e97a715b07c7255d89bc1b85da2af56fd32246c8a70de4a214eb243be",
+            "locator": "paragraph:1;lines:1-1",
+            "quote": "训练集:用于拟合模型的内部参数。"
+          }
+        ]
+      },
+      {
+        "title": "验证集:用于比较模型和确定超参数。",
+        "summary": "",
+        "sources": [
+          {
+            "id": "chunk_4f58537442a72b06e652e7c0d023cbed4221ee1128d7cec9b7b09ba7c9fecdb4",
+            "locator": "paragraph:2;lines:3-3",
+            "quote": "验证集:用于比较模型和确定超参数。"
+          }
+        ]
+      },
+      {
+        "title": "测试集:用于在模型选择结束后独立评价表现。",
+        "summary": "",
+        "sources": [
+          {
+            "id": "chunk_93f8e43d1fdc30811191a34426607c5a455e891b8657da77b188a7cb3ab5a3f0",
+            "locator": "paragraph:3;lines:5-5",
+            "quote": "测试集:用于在模型选择结束后独立评价表现。"
+          }
+        ]
+      }
+    ]
+  },
+  "revised_portrait": {
+    "questionnaire": {},
+    "settings": {
+      "goal": "",
+      "notes": "",
+      "focus_topics": []
+    },
+    "imported_mistakes": [
+      {
+        "id": "38e06422-6caf-48e4-af33-605cc071bfb7",
+        "topic": "训练集",
+        "question": "[paragraph:1;lines:1-1] 将验证集错误地用于最终评估。",
+        "file_name": "mistakes.txt",
+        "locator": "paragraph:1;lines:1-1",
+        "created_at": "2026-12-12T12:31:20.269Z"
+      },
+      {
+        "id": "4f4534a5-f34a-44d9-9618-cd1966f4dec7",
+        "topic": "训练集",
+        "question": "我混淆了训练和测试数据。",
+        "file_name": "",
+        "locator": "",
+        "created_at": "2026-12-12T12:31:20.233Z"
+      }
+    ],
+    "mistake_topics": [
+      {
+        "topic": "训练集",
+        "count": 2
+      }
+    ],
+    "ready": true,
+    "mastery": {
+      "ready": false,
+      "message": "完成一次摸底后可查看知识点掌握度。",
+      "mastered": [],
+      "consolidating": [],
+      "priority_support": [],
+      "next_practice_concept_ids": [],
+      "next_practice_names": [],
+      "progress": [],
+      "unseen": []
+    },
+    "concept_cards": [
+      {
+        "key": "topic-d633ed1dfd135aa6775eeb413c34b66a046e12028c0a0ff5e210f9eded7f8097",
+        "name": "训练集",
+        "system_state": "imported_mistakes",
+        "mastery": null,
+        "attempted_count": 0,
+        "correct_count": 0,
+        "mistake_ids": [
+          "38e06422-6caf-48e4-af33-605cc071bfb7",
+          "4f4534a5-f34a-44d9-9618-cd1966f4dec7"
+        ],
+        "practice_attempts": 0,
+        "revision": {
+          "state": "understood",
+          "reason": "已能解释区别",
+          "updated_at": "2026-12-12T12:31:20.327Z"
+        }
+      }
+    ],
+    "revision_url": "/api/v1/student/courses/course_study_c34d0ea9eecb4881864577f8d612c615/classes/class_personal/profile/revisions/",
+    "intake_url": "/api/v1/student/courses/course_study_c34d0ea9eecb4881864577f8d612c615/classes/class_personal/intake/",
+    "next_step": {
+      "kind": "baseline_after_revision",
+      "title": "用一次摸底验证当前理解",
+      "topic": null,
+      "reason": "现有错题依据已经按你的修订处理。",
+      "steps": [
+        "选一份已读过的资料",
+        "完成一组摸底题",
+        "核对逐题反馈"
+      ],
+      "action_url": "/api/v1/student/courses/course_study_c34d0ea9eecb4881864577f8d612c615/classes/class_personal/baseline/"
+    },
+    "history": [],
+    "evidence_types": [
+      "imported_mistakes"
+    ]
+  },
+  "portrait_after_retake": {
+    "questionnaire": {},
+    "settings": {
+      "goal": "",
+      "notes": "",
+      "focus_topics": []
+    },
+    "imported_mistakes": [
+      {
+        "id": "38e06422-6caf-48e4-af33-605cc071bfb7",
+        "topic": "训练集",
+        "question": "[paragraph:1;lines:1-1] 将验证集错误地用于最终评估。",
+        "file_name": "mistakes.txt",
+        "locator": "paragraph:1;lines:1-1",
+        "created_at": "2026-12-12T12:31:20.269Z"
+      }
+    ],
+    "mistake_topics": [
+      {
+        "topic": "训练集",
+        "count": 1
+      }
+    ],
+    "ready": true,
+    "mastery": {
+      "ready": true,
+      "message": "掌握度仅由诊断测评和阶段评测更新，最高为 0.9。",
+      "mastered": [
+        {
+          "concept_id": "material_3652db6b624d62637090fd45f118b08f",
+          "name": "训练集",
+          "band": "mastered",
+          "misconceptions": [],
+          "evidence_count": 2,
+          "source_locator": "release-1",
+          "mastery": 0.9,
+          "attempted_count": 2,
+          "correct_count": 2,
+          "attempt_status": "attempted"
+        }
+      ],
+      "consolidating": [],
+      "priority_support": [
+        {
+          "concept_id": "material_579a331456c22374d2639ef93fd3cf9f",
+          "name": "测试集",
+          "band": "priority_support",
+          "misconceptions": [],
+          "evidence_count": 2,
+          "source_locator": "release-1",
+          "mastery": 0.0,
+          "attempted_count": 2,
+          "correct_count": 0,
+          "attempt_status": "attempted"
+        },
+        {
+          "concept_id": "material_ced78f42f6cf0cb6d62f53f139c5192c",
+          "name": "验证集",
+          "band": "priority_support",
+          "misconceptions": [],
+          "evidence_count": 2,
+          "source_locator": "release-1",
+          "mastery": 0.0,
+          "attempted_count": 2,
+          "correct_count": 0,
+          "attempt_status": "attempted"
+        }
+      ],
+      "next_practice_concept_ids": [
+        "material_579a331456c22374d2639ef93fd3cf9f",
+        "material_ced78f42f6cf0cb6d62f53f139c5192c"
+      ],
+      "next_practice_names": [
+        "测试集",
+        "验证集"
+      ],
+      "progress": [],
+      "unseen": []
+    },
+    "concept_cards": [
+      {
+        "key": "topic-86f72027dc276e0ff60f554d9ed570f323861b46e84828c4068149c387e9a526",
+        "name": "测试集",
+        "system_state": "priority_support",
+        "mastery": 0.0,
+        "attempted_count": 2,
+        "correct_count": 0,
+        "mistake_ids": [],
+        "practice_attempts": 0,
+        "revision": null
+      },
+      {
+        "key": "topic-09de2136e139f934d7083589c75f99f9c92d5f4af56ab8296b4e44fcf7ab3db0",
+        "name": "验证集",
+        "system_state": "priority_support",
+        "mastery": 0.0,
+        "attempted_count": 2,
+        "correct_count": 0,
+        "mistake_ids": [],
+        "practice_attempts": 0,
+        "revision": null
+      },
+      {
+        "key": "topic-d633ed1dfd135aa6775eeb413c34b66a046e12028c0a0ff5e210f9eded7f8097",
+        "name": "训练集",
+        "system_state": "mastered",
+        "mastery": 0.9,
+        "attempted_count": 2,
+        "correct_count": 2,
+        "mistake_ids": [
+          "38e06422-6caf-48e4-af33-605cc071bfb7"
+        ],
+        "practice_attempts": 0,
+        "revision": null
+      }
+    ],
+    "revision_url": "/api/v1/student/courses/course_study_c34d0ea9eecb4881864577f8d612c615/classes/class_personal/profile/revisions/",
+    "intake_url": "/api/v1/student/courses/course_study_c34d0ea9eecb4881864577f8d612c615/classes/class_personal/intake/",
+    "next_step": {
+      "kind": "review_concept",
+      "title": "复习验证集",
+      "topic": "验证集",
+      "reason": "该知识点最近累计答对 0 题，共作答 2 题。",
+      "prompt": "试着解释验证集，并指出你最容易混淆的地方。",
+      "steps": [
+        "回看讲义原文",
+        "找出错题里最早出错的一步",
+        "用一道新题检查是否理解"
+      ],
+      "action_url": "/api/v1/student/courses/course_study_c34d0ea9eecb4881864577f8d612c615/classes/class_personal/files/",
+      "target_key": "topic-09de2136e139f934d7083589c75f99f9c92d5f4af56ab8296b4e44fcf7ab3db0"
+    },
+    "history": [
+      {
+        "paper_id": "paper_task_2509362775a34dca853905403bdca146d8a6a0916c200a8aeff7a513c9b6620d",
+        "task_type": "diagnostic",
+        "task_label": "摸底练习",
+        "completed_at": "2026-12-12T12:31:24.488Z",
+        "total_score": 1.0,
+        "max_score": 3.0,
+        "wrong_count": 2,
+        "result_url": "/api/v1/student/courses/course_study_c34d0ea9eecb4881864577f8d612c615/classes/class_personal/results/paper_task_2509362775a34dca853905403bdca146d8a6a0916c200a8aeff7a513c9b6620d/?flow=<本次流程令牌>"
+      },
+      {
+        "paper_id": "paper_task_ac6c359d84e49d483be00f9819596aa8ffb90af5986dace9e8fe8f3ffc33abf8",
+        "task_type": "diagnostic",
+        "task_label": "摸底练习",
+        "completed_at": "2026-12-12T12:31:22.872Z",
+        "total_score": 1.0,
+        "max_score": 3.0,
+        "wrong_count": 2,
+        "result_url": "/api/v1/student/courses/course_study_c34d0ea9eecb4881864577f8d612c615/classes/class_personal/results/paper_task_ac6c359d84e49d483be00f9819596aa8ffb90af5986dace9e8fe8f3ffc33abf8/?flow=<本次流程令牌>"
+      }
+    ],
+    "evidence_types": [
+      "baseline",
+      "imported_mistakes"
+    ]
+  },
+  "qa": {
+    "available": false,
+    "answer": null,
+    "message": null,
+    "errors": {}
+  },
+  "outline_workflow": {
+    "plan": {
+      "id": "940d3865-14fd-469a-925e-a7c228cc25d9",
+      "title": "思想实验示例",
+      "weeks": 3,
+      "mode": "local",
+      "state": "active",
+      "chapters": [
+        {
+          "title": "第一章 优化方法",
+          "topics": [
+            {
+              "key": "102ca5126493d827884ebebb4210c839a3c23e74de7bba09bf501b47ea5cf6e1",
+              "name": "梯度下降",
+              "minutes": 18,
+              "difficulty": "basic",
+              "prerequisite": "",
+              "status": "doubt",
+              "pace": "slow",
+              "attempts": 2,
+              "correct": 0,
+              "followups": 3,
+              "adjusted_minutes": 24,
+              "next_action": "回顾前置概念，再做同类练习。"
+            },
+            {
+              "key": "f9acb6a827900bcb58eb3d1713fc7cab85483d30de050f1f65f66e3e30508692",
+              "name": "学习率",
+              "minutes": 18,
+              "difficulty": "basic",
+              "prerequisite": "梯度下降",
+              "status": "unseen",
+              "pace": "steady",
+              "attempts": 0,
+              "correct": 0,
+              "followups": 0,
+              "adjusted_minutes": 18,
+              "next_action": "学习后做即时巩固。"
+            }
+          ]
+        },
+        {
+          "title": "第二章 模型验证",
+          "topics": [
+            {
+              "key": "09de2136e139f934d7083589c75f99f9c92d5f4af56ab8296b4e44fcf7ab3db0",
+              "name": "验证集",
+              "minutes": 18,
+              "difficulty": "key",
+              "prerequisite": "",
+              "status": "unseen",
+              "pace": "steady",
+              "attempts": 0,
+              "correct": 0,
+              "followups": 0,
+              "adjusted_minutes": 18,
+              "next_action": "学习后做即时巩固。"
+            }
+          ]
+        }
+      ],
+      "overview": {
+        "unseen": 2,
+        "learning": 0,
+        "doubt": 1,
+        "mastered": 0
+      }
+    },
+    "transcript": {
+      "conversation": {
+        "id": "4e72f472-830e-4570-b4c7-739c02305be6",
+        "title": "梯度与步长",
+        "topic": "梯度下降",
+        "archived": false,
+        "forked_from": null,
+        "updated_at": "2026-12-12T12:31:26.635Z"
+      },
+      "turns": [
+        {
+          "id": 15,
+          "request_id": "689186a8-4d66-45eb-98b6-8f3106e06063",
+          "question": "我不懂梯度下降，学习率是什么？",
+          "skill": "study",
+          "status": "complete",
+          "response": {
+            "reply": "想象你站在抛物线的右坡，坡度告诉你上坡的方向。梯度下降往反方向走，学习率决定一步迈多大。\n可先核对「optimization.txt」里的这一段：梯度下降:沿导数的反方向更新参数。学习率决定每一步走多远。",
+            "hint": "在图中把起点设为 2，先用 η=0.1 走一步，再提高学习率观察跨过原点时的变化。",
+            "check": "固定起点 x=2。对 f(x)=x²，若 η=0.1，第一步更新后 x 是多少？",
+            "summary": "复习梯度下降。 在图中把起点设为 2，先用 η=0.1 走一步，再提高学习率观察跨过原点时的变化。",
+            "sources": [
+              {
+                "id": "85",
+                "file_name": "optimization.txt",
+                "locator": "paragraph:1;lines:1-1",
+                "quote": "梯度下降:沿导数的反方向更新参数。学习率决定每一步走多远。"
+              }
+            ],
+            "visual": "gradient",
+            "mode": "local",
+            "prompt_version": "1",
+            "graph": null,
+            "context": {
+              "recent_turns": 0,
+              "checkpoint_turns": 0
+            }
+          },
+          "created_at": "2026-12-12T12:31:25.979Z",
+          "attachment": {}
+        },
+        {
+          "id": 16,
+          "request_id": "05fe147e-020d-4dc3-b3ea-31b3caa9fefa",
+          "question": "第一步为什么这样做？",
+          "skill": "study",
+          "status": "complete",
+          "response": {
+            "reply": "接着上一轮，我们先检查你刚刚的思路。\n想象你站在抛物线的右坡，坡度告诉你上坡的方向。梯度下降往反方向走，学习率决定一步迈多大。\n可先核对「optimization.txt」里的这一段：梯度下降:沿导数的反方向更新参数。学习率决定每一步走多远。",
+            "hint": "在图中把起点设为 2，先用 η=0.1 走一步，再提高学习率观察跨过原点时的变化。",
+            "check": "固定起点 x=2。对 f(x)=x²，若 η=0.1，第一步更新后 x 是多少？",
+            "summary": "复习梯度下降。 在图中把起点设为 2，先用 η=0.1 走一步，再提高学习率观察跨过原点时的变化。",
+            "sources": [
+              {
+                "id": "85",
+                "file_name": "optimization.txt",
+                "locator": "paragraph:1;lines:1-1",
+                "quote": "梯度下降:沿导数的反方向更新参数。学习率决定每一步走多远。"
+              }
+            ],
+            "visual": "gradient",
+            "mode": "local",
+            "prompt_version": "1",
+            "graph": null,
+            "context": {
+              "recent_turns": 1,
+              "checkpoint_turns": 0
+            }
+          },
+          "created_at": "2026-12-12T12:31:26.069Z",
+          "attachment": {}
+        },
+        {
+          "id": 18,
+          "request_id": "20ae9bd0-ed38-4b63-8117-435feda06219",
+          "question": "f(x)=x^2, x0=2，学习率=0.1。我的梯度=2；新位置=1.8。",
+          "skill": "homework",
+          "status": "complete",
+          "response": {
+            "reply": "接着上一轮，我们先检查你刚刚的思路。\n最早的错步在求导。你把 x=2 处的梯度写为 2。先对 x² 使用幂函数求导规则，再代入起点。",
+            "hint": "先检查是否正确代入已知量。",
+            "check": "哪一行开始无法从上一行推出？",
+            "summary": "复习梯度下降。 先检查是否正确代入已知量。",
+            "sources": [
+              {
+                "id": "89",
+                "file_name": "optimization.txt",
+                "locator": "paragraph:1;lines:1-1",
+                "quote": "梯度下降:沿导数的反方向更新参数。学习率决定每一步走多远。"
+              }
+            ],
+            "visual": "gradient",
+            "mode": "local",
+            "prompt_version": "1",
+            "graph": null,
+            "context": {
+              "recent_turns": 2,
+              "checkpoint_turns": 0
+            }
+          },
+          "created_at": "2026-12-12T12:31:26.558Z",
+          "attachment": {}
+        },
+        {
+          "id": 19,
+          "request_id": "f082421e-fcc8-4900-80d2-e9194aebd80e",
+          "question": "帮我检查这份笔记。",
+          "skill": "notes",
+          "status": "complete",
+          "response": {
+            "reply": "接着上一轮，我们先检查你刚刚的思路。\n本地笔记检查。\n目前没有明显的标题层级，可以按定义、推导、例题分段。\n这段笔记里还没有明确的应用例子。\n建议给主要结论补上前提条件。",
+            "hint": "用一句话写清每个结论在什么条件下成立。",
+            "check": "这份笔记中哪条结论缺少前置条件或反例？",
+            "summary": "复习梯度下降。 用一句话写清每个结论在什么条件下成立。",
+            "sources": [
+              {
+                "id": "附件",
+                "file_name": "self-notes.md",
+                "locator": "资料全文摘录",
+                "quote": "[paragraph:1;lines:1-2] # 更新规则\n先求方向,再看步长。"
+              }
+            ],
+            "visual": "gradient",
+            "mode": "local",
+            "prompt_version": "1",
+            "graph": null,
+            "context": {
+              "recent_turns": 3,
+              "checkpoint_turns": 0
+            }
+          },
+          "created_at": "2026-12-12T12:31:26.627Z",
+          "attachment": {
+            "name": "self-notes.md",
+            "locator": "资料全文摘录",
+            "text": "[paragraph:1;lines:1-2] # 更新规则\n先求方向,再看步长。",
+            "engine": "document",
+            "truncated": false
+          }
+        }
+      ],
+      "older_before": null
+    },
+    "practice_feedback": {
+      "topic": "梯度下降",
+      "correct": 0,
+      "total": 2,
+      "details": [
+        {
+          "index": 0,
+          "correct": false,
+          "hint": "想象站在曲线上，导数指向局部上升的方向。",
+          "feedback": "先按提示重新推演这一步。"
+        },
+        {
+          "index": 1,
+          "correct": false,
+          "hint": "先在初始点求导，再乘学习率，并从起点减去。",
+          "feedback": "先按提示重新推演这一步。"
+        }
+      ],
+      "status": "doubt"
+    }
+  }
+}
